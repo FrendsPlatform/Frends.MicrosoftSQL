@@ -1,0 +1,18 @@
+[
+  {
+    "Task": "Frends.MicrosoftSQL.ExecuteQueryToFile",
+    "Migrations": [
+      {
+        "Version": "3.0.0",
+        "Description": "Move ConnectionString from Input to Connection.",
+        "Migration": [
+          {
+            "Type": "Copy",
+            "Source": "Input.ConnectionString",
+            "Target": "Connection.ConnectionString"
+          }
+        ]
+      }
+    ]
+  }
+]
