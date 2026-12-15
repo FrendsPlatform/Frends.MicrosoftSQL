@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.1.0] - 2026-12-15
+
+### Added
+
+- Added support for .NET 10 alongside .NET 8.
+- Added migration file describing how parameters are migrated from earlier versions.
+
+### Fixed
+
+- Updated Azure.Identity and Microsoft.Identity.Client dependencies to fix a known security vulnerability.
+
 ## [4.0.0] - 2026-11-04
 
 ### Changed
