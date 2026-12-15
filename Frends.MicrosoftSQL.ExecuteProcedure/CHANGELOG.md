@@ -1,6 +1,15 @@
 # Changelog
 
-## [4.0.0] - 2026-11-09
+## [4.1.0] - 2026-12-14
+
+### Important
+
+- This package adds migration file (migration.json) for automatic migration. At the time of writing, this Frends feature is not available and will be added in a future Frends release.
+
+## [4.0.0] - 2026-11-09 (UNLISTED, use 4.1.0)
+
+> This version has been unlisted from the official NuGet feed and is no longer available for new installations or upgrades.
+> Please use 4.1.0 instead; Processes already using 4.0.0 need no action.
 
 ### Changed
 
