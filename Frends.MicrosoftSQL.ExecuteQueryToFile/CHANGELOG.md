@@ -9,10 +9,7 @@
 ### Changed
 - update CsvHelper to 33.1.0 for compatibility with other tasks.
 
-## [3.1.0] - 2026-11-09 (UNLISTED, use 3.2.0)
-
-> This version has been unlisted from the official NuGet feed and is no longer available for new installations or upgrades.
-> Please use 3.2.0 instead; Processes already using 3.x need no action.
+## [3.1.0] - 2026-11-09
 
 ### Changed
 
